@@ -20,7 +20,7 @@
     "format": ["cjs", "esm"]
   },
   "dependencies": {
-    "@babel/runtime": "^7.13.10",
+    "@babel/runtime": "^7.26.10",
     "@usertour-ui/react-slot": "workspace:*"
   },
   "devDependencies": {

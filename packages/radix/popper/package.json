@@ -19,7 +19,7 @@
     "format": ["cjs", "esm"]
   },
   "dependencies": {
-    "@babel/runtime": "^7.13.10",
+    "@babel/runtime": "^7.26.10",
     "@floating-ui/react-dom": "^2.0.0",
     "@usertour-ui/react-arrow": "workspace:*",
     "@usertour-ui/react-compose-refs": "workspace:*",
