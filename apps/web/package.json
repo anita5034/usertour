@@ -75,7 +75,7 @@
     "@usertour-ui/ui-utils": "workspace:^",
     "@usertour-ui/use-toast": "workspace:^",
     "apollo3-cache-persist": "^0.14.1",
-    "axios": "^1.6.0",
+    "axios": "^1.13.5",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "context": "link:@apollo/client/link/context",
